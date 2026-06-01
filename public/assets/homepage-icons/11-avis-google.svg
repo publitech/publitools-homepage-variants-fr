@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- 5 étoiles avec badge G -->
+  <path d="M12 22 L14 18 L18 18 L15 15 L16 11 L12 13 L8 11 L9 15 L6 18 L10 18 Z" fill="#FF7A1A"/>
+  <path d="M24 18 L26 14 L30 14 L27 11 L28 7 L24 9 L20 7 L21 11 L18 14 L22 14 Z" fill="#FF7A1A"/>
+  <path d="M36 22 L38 18 L42 18 L39 15 L40 11 L36 13 L32 11 L33 15 L30 18 L34 18 Z" fill="#FF7A1A"/>
+  <!-- Badge Google -->
+  <circle cx="24" cy="34" r="6" fill="#0B1F3A"/>
+  <text x="24" y="37" font-family="sans-serif" font-size="8" font-weight="bold" fill="white" text-anchor="middle">G</text>
+</svg>

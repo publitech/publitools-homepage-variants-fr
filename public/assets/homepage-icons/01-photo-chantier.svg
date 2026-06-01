@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Cadre appareil photo stylisé chantier -->
+  <rect x="8" y="14" width="32" height="22" rx="3" stroke="#0B1F3A" stroke-width="2" fill="#F4F6F8"/>
+  <circle cx="24" cy="25" r="6" stroke="#FF7A1A" stroke-width="2" fill="none"/>
+  <circle cx="24" cy="25" r="3" fill="#FF7A1A"/>
+  <!-- Viseur supérieur -->
+  <rect x="18" y="10" width="12" height="4" rx="1" fill="#101820"/>
+  <circle cx="36" cy="18" r="1.5" fill="#FF7A1A"/>
+</svg>

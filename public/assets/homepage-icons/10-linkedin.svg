@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Carré "in" pro -->
+  <rect x="10" y="10" width="28" height="28" rx="4" fill="#0B1F3A"/>
+  <rect x="15" y="21" width="4" height="12" fill="white"/>
+  <circle cx="17" cy="16" r="2.5" fill="white"/>
+  <path d="M23 21 L23 24 Q23 28 27 28 Q31 28 31 24 L31 21 L27 21 L27 24 Q27 26 25 26 Q23 26 23 24 Z" fill="white"/>
+</svg>

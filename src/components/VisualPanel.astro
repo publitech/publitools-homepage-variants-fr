@@ -1,33 +1,89 @@
 ---
 import { assets } from '../data/assets';
 const { kind = 'publish' } = Astro.props;
-const previewMap = [
-  ['Google Business', assets.google],
-  ['Facebook', assets.facebook],
-  ['Instagram', assets.instagram],
-  ['LinkedIn', assets.linkedin],
+
+const networkIcons = [
+  ['Google Business', assets.iconsV2.googleBusiness],
+  ['Facebook', assets.iconsV2.facebook],
+  ['Instagram', assets.iconsV2.instagram],
+  ['LinkedIn', assets.iconsV2.linkedin],
 ];
+
+const iconGroups: Record<string, Array<[string, string, string]>> = {
+  material: [
+    ['Photo chantier', assets.iconsV2.photoChantier, 'Une photo ou vidéo de chantier suffit pour partir du réel.'],
+    ['Vocal artisan', assets.iconsV2.vocalArtisan, 'L’explication terrain devient une base de publication claire.'],
+    ['Avis Google', assets.iconsV2.avisGoogle, 'Les avis clients deviennent des preuves réutilisables.'],
+    ['Logo & couleurs', assets.iconsV2.logoCouleursEntreprise, 'La communication reste reconnaissable.'],
+  ],
+  voice: [
+    ['1 photo + 1 vocal', assets.iconsV2.vocalArtisan, 'Le chantier est expliqué sans écrire un texte marketing.'],
+    ['IA PubliTools', assets.iconsV2.iaPublitools, 'Le contenu est préparé pour vos supports en ligne.'],
+    ['Retouche visuelle', assets.iconsV2.retoucheVisuelle, 'Les visuels de chantier sont plus propres.'],
+    ['Validation humaine', assets.iconsV2.validationHumaine, 'Vous gardez le dernier mot.'],
+  ],
+  beforeAfter: [
+    ['Avant / après', assets.iconsV2.avantApres, 'La transformation est visible en un coup d’œil.'],
+    ['Chantier terminé', assets.iconsV2.chantierTermine, 'Le travail livré devient une preuve concrète.'],
+    ['Logo & couleurs', assets.iconsV2.logoCouleursEntreprise, 'Les visuels restent à votre image.'],
+  ],
+  publish: [
+    ['Publication 1 clic', assets.iconsV2.publication1Clic, 'Publier sans refaire chaque réseau à la main.'],
+    ['Programmation', assets.iconsV2.programmationPublication, 'Planifier les contenus quand c’est plus pratique.'],
+    ['Réseaux connectés', assets.iconsV2.reseauxConnectes, 'Google Business, Facebook, Instagram, LinkedIn.'],
+  ],
+  output: [
+    ['IA PubliTools', assets.iconsV2.iaPublitools, 'Textes, formats et déclinaisons sont préparés.'],
+    ['Réseaux connectés', assets.iconsV2.reseauxConnectes, 'La même matière sert plusieurs destinations.'],
+    ['Résultats mesurés', assets.iconsV2.resultatsMesures, 'Les performances restent lisibles.'],
+  ],
+  validation: [
+    ['Validation humaine', assets.iconsV2.validationHumaine, 'Relire, corriger, choisir les destinations.'],
+    ['Publication 1 clic', assets.iconsV2.publication1Clic, 'Publier seulement quand c’est validé.'],
+    ['Programmation', assets.iconsV2.programmationPublication, 'Programmer sans perdre le contrôle.'],
+  ],
+  reviews: [
+    ['Avis Google', assets.iconsV2.avisGoogle, 'Faire remonter les preuves clients.'],
+    ['SMS avis client', assets.iconsV2.smsAvisClient, 'Demander l’avis au bon moment.'],
+    ['Visibilité locale', assets.iconsV2.visibiliteLocale, 'Rendre la réputation plus visible localement.'],
+  ],
+  sms: [
+    ['SMS avis client', assets.iconsV2.smsAvisClient, 'Un message clair avec le lien d’avis Google.'],
+    ['Avis Google', assets.iconsV2.avisGoogle, 'Les avis deviennent une preuve durable.'],
+    ['Résultats mesurés', assets.iconsV2.resultatsMesures, 'Suivre l’effort de collecte.'],
+  ],
+  reviewCard: [
+    ['Avis Google', assets.iconsV2.avisGoogle, 'Transformer la preuve client en contenu visible.'],
+    ['Logo & couleurs', assets.iconsV2.logoCouleursEntreprise, 'Adapter le visuel à l’entreprise.'],
+    ['Google Business', assets.iconsV2.googleBusiness, 'Renforcer la présence locale.'],
+  ],
+};
+
+const icons = iconGroups[kind] ?? iconGroups.publish;
 ---
 <div class="visual-panel" data-visual={kind}>
+  <div class="icon-feature-grid" aria-label="Fonctions PubliTools illustrées">
+    {icons.map(([label, src, description]) => (
+      <article class="icon-feature-card">
+        <img src={src} alt="" loading="lazy" width="48" height="48" />
+        <strong>{label}</strong>
+        <p>{description}</p>
+      </article>
+    ))}
+  </div>
+
   {kind === 'beforeAfter' && (
-    <div class="before-after">
+    <div class="before-after visual-support">
       <figure><img src={assets.avant} alt="Cuisine avant rénovation." loading="lazy" /><figcaption>Avant</figcaption></figure>
       <figure><img src={assets.apres} alt="Cuisine rénovée après travaux." loading="lazy" /><figcaption>Après</figcaption></figure>
     </div>
   )}
-  {kind === 'validation' && <img class="wide-mockup" src={assets.ui} alt="Écran PubliTools de validation avec texte, visuel, boutons Programmer et Publier, et 4 destinations cochées." loading="lazy" />}
-  {kind === 'sms' && <img class="phone-mockup" src={assets.sms} alt="Mockup SMS de demande d’avis Google envoyé à un client." loading="lazy" />}
-  {kind === 'reviewCard' && <img class="square-mockup" src={assets.avis} alt="Visuel d’avis Google anonymisé transformé en contenu brandé." loading="lazy" />}
+  {kind === 'validation' && <img class="wide-mockup visual-support" src={assets.ui} alt="Écran PubliTools de validation avec texte, visuel, boutons Programmer et Publier, et 4 destinations cochées." loading="lazy" />}
+  {kind === 'sms' && <img class="phone-mockup visual-support" src={assets.sms} alt="Mockup SMS de demande d’avis Google envoyé à un client." loading="lazy" />}
+  {kind === 'reviewCard' && <img class="square-mockup visual-support" src={assets.avis} alt="Visuel d’avis Google anonymisé transformé en contenu brandé." loading="lazy" />}
   {(kind === 'publish' || kind === 'output' || kind === 'reviews') && (
-    <div class="preview-grid">
-      {previewMap.map(([name, src]) => <figure><img src={src} alt={`Preview native ${name} générée depuis un chantier.`} loading="lazy" /><figcaption>{name}</figcaption></figure>)}
-    </div>
-  )}
-  {(kind === 'material' || kind === 'voice') && (
-    <div class="input-cards">
-      <img src={assets.app} alt="Mockup mobile PubliTools avec chantiers récents." loading="lazy" />
-      <div class="wave-card"><span>Vocal chantier</span><i></i><i></i><i></i><i></i><i></i></div>
-      <img src={assets.icons} alt="Icônes Google Business, Facebook, Instagram et LinkedIn." loading="lazy" />
+    <div class="network-icon-row visual-support" aria-label="Destinations de publication">
+      {networkIcons.map(([name, src]) => <figure><img src={src} alt="" loading="lazy" width="48" height="48" /><figcaption>{name}</figcaption></figure>)}
     </div>
   )}
 </div>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Split avant/après -->
+  <rect x="8" y="12" width="16" height="24" rx="2" fill="#F4F6F8" stroke="#0B1F3A" stroke-width="2"/>
+  <rect x="24" y="12" width="16" height="24" rx="2" fill="#F4F6F8" stroke="#FF7A1A" stroke-width="2"/>
+  <!-- Flèche transformation -->
+  <path d="M18 24 L30 24 M26 20 L30 24 L26 28" stroke="#FF7A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Symboles avant/après -->
+  <text x="16" y="26" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0B1F3A" text-anchor="middle">A</text>
+  <text x="32" y="26" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FF7A1A" text-anchor="middle">A</text>
+</svg>

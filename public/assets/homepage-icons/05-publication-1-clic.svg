@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Main + curseur clic -->
+  <path d="M18 28 L18 20 Q18 18 20 18 Q22 18 22 20 L22 16 Q22 14 24 14 Q26 14 26 16 L26 18 Q26 16 28 16 Q30 16 30 18 L30 20 Q30 18 32 18 Q34 18 34 20 L34 28 Q34 32 30 36 L22 36 Q18 32 18 28 Z" fill="#FF7A1A" stroke="#101820" stroke-width="1.5"/>
+  <!-- Badge "1" -->
+  <circle cx="36" cy="12" r="5" fill="#0B1F3A"/>
+  <text x="36" y="15" font-family="sans-serif" font-size="8" font-weight="bold" fill="white" text-anchor="middle">1</text>
+</svg>

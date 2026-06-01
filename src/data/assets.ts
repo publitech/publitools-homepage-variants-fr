@@ -1,4 +1,6 @@
 const base = 'https://pub-5e559559ce914c5990f858683a782702.r2.dev/assets/website/homepage/fr/2026-06-01/';
+const iconBase = '/assets/homepage-icons/';
+
 export const assets = {
   chantierBain: base + 'chantier-salle-bain.png',
   chantierFacade: base + 'chantier-facade-ravalement.png',
@@ -14,4 +16,26 @@ export const assets = {
   avis: base + 'visuel-avis-branded.png',
   app: base + 'mockup-app-iphone.png',
   icons: base + 'icones-4-reseaux.png',
+  iconsV2: {
+    photoChantier: iconBase + '01-photo-chantier.svg',
+    vocalArtisan: iconBase + '02-vocal-artisan.svg',
+    iaPublitools: iconBase + '03-ia-publitools.svg',
+    validationHumaine: iconBase + '04-validation-humaine.svg',
+    publication1Clic: iconBase + '05-publication-1-clic.svg',
+    programmationPublication: iconBase + '06-programmation-publication.svg',
+    googleBusiness: iconBase + '07-google-business.svg',
+    facebook: iconBase + '08-facebook.svg',
+    instagram: iconBase + '09-instagram.svg',
+    linkedin: iconBase + '10-linkedin.svg',
+    avisGoogle: iconBase + '11-avis-google.svg',
+    smsAvisClient: iconBase + '12-sms-avis-client.svg',
+    retoucheVisuelle: iconBase + '13-retouche-visuelle.svg',
+    logoCouleursEntreprise: iconBase + '14-logo-couleurs-entreprise.svg',
+    chantierTermine: iconBase + '15-chantier-termine.svg',
+    avantApres: iconBase + '16-avant-apres.svg',
+    visibiliteLocale: iconBase + '17-visibilite-locale.svg',
+    resultatsMesures: iconBase + '18-resultats-mesures.svg',
+    artisanEntrepriseBtp: iconBase + '19-artisan-entreprise-btp.svg',
+    reseauxConnectes: iconBase + '20-reseaux-connectes.svg',
+  },
 } as const;

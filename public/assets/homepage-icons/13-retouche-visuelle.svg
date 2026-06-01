@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Baguette magique + étincelles -->
+  <path d="M14 34 L20 28 L22 30 L16 36 Z" fill="#101820"/>
+  <rect x="19" y="25" width="3" height="12" rx="1" fill="#FF7A1A" transform="rotate(-45 20.5 31)"/>
+  <circle cx="26" cy="22" r="1.5" fill="#FF7A1A"/>
+  <!-- Étincelles -->
+  <path d="M30 18 L31 16 L32 18 L34 17 L33 19 L35 20 L33 21 L34 23 L32 22 L31 24 L30 22 L28 23 L29 21 L27 20 L29 19 Z" fill="#FF7A1A"/>
+  <path d="M18 14 L19 12 L20 14 L22 13 L21 15 L23 16 L21 17 L22 19 L20 18 L19 20 L18 18 L16 19 L17 17 L15 16 L17 15 Z" fill="#0B1F3A"/>
+</svg>

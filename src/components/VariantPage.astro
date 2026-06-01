@@ -6,6 +6,29 @@ import VisualPanel from './VisualPanel.astro';
 import { assets } from '../data/assets';
 const { variant } = Astro.props;
 const d = variant.data;
+
+const heroHighlights = [
+  ['1 photo + 1 vocal', assets.iconsV2.vocalArtisan],
+  ['Validation humaine', assets.iconsV2.validationHumaine],
+  ['Publication 1 clic', assets.iconsV2.publication1Clic],
+  ['Programmation', assets.iconsV2.programmationPublication],
+];
+
+const coreCapabilities = [
+  ['Matière chantier', 'Photo, vidéo, vocal ou texte : PubliTools part de ce que l’entreprise a déjà.', assets.iconsV2.photoChantier],
+  ['Contenus préparés', 'Textes, visuels, formats réseau, retouches, carrousels et avant/après.', assets.iconsV2.iaPublitools],
+  ['Contrôle avant sortie', 'L’entreprise relit, corrige, choisit le design et valide avant publication.', assets.iconsV2.validationHumaine],
+  ['Diffusion multi-réseaux', 'Google Business, Facebook, Instagram et LinkedIn depuis une validation.', assets.iconsV2.reseauxConnectes],
+  ['Avis Google par SMS', 'Demande d’avis au bon moment, puis réutilisation de l’avis en contenu visible.', assets.iconsV2.smsAvisClient],
+  ['Résultats lisibles', 'Des preuves chiffrées affichées sans promettre de garantie individuelle.', assets.iconsV2.resultatsMesures],
+];
+
+const networkIcons = [
+  ['Google Business', assets.iconsV2.googleBusiness],
+  ['Facebook', assets.iconsV2.facebook],
+  ['Instagram', assets.iconsV2.instagram],
+  ['LinkedIn', assets.iconsV2.linkedin],
+];
 ---
 <BaseLayout title={`${d.label} — ${d.angle} — PubliTools`} description={d.subheadline}>
   <header class="site-header">
@@ -22,23 +45,53 @@ const d = variant.data;
         <NetworkBadges badges={d.badges} />
         <p class="reassurance">{d.reassurance}</p>
       </div>
-      <div class="hero-stage" id="demo">
-        <div class="hero-card hero-card--photo"><img src={d.heroImage} alt={d.heroImageAlt} loading="eager" /></div>
-        <div class="hero-card hero-card--ui"><img src={assets.ui} alt="Interface de validation PubliTools avec 4 destinations activées." loading="eager" /></div>
-        <div class="hero-destinations" aria-label="Publication 4 destinations"><span>Google Business</span><span>Facebook</span><span>Instagram</span><span>LinkedIn</span></div>
-        <div class="hero-flow-copy">{d.heroCopy.map((item: string) => <p>{item}</p>)}</div>
+      <div class="hero-stage" id="demo" aria-label="Aperçu PubliTools">
+        <div class="hero-media-card"><img src={d.heroImage} alt={d.heroImageAlt} loading="eager" /></div>
+        <div class="hero-ui-card"><img src={assets.ui} alt="Interface de validation PubliTools avec texte, visuel, boutons Programmer et Publier, et 4 destinations cochées." loading="eager" /></div>
+        <div class="hero-icon-strip" aria-label="Fonctions clés">
+          {heroHighlights.map(([label, src]) => (
+            <article><img src={src} alt="" loading="eager" width="48" height="48" /><span>{label}</span></article>
+          ))}
+        </div>
+        <div class="animation-placeholder">Emplacement animation future : visuel court à produire plus tard.</div>
       </div>
     </section>
-    <section class="section section--tight" aria-labelledby="how-title">
-      <p class="eyebrow">Mécanisme</p><h2 id="how-title">Photo, vocal, validation, publication.</h2>
-      <div class="process">{['Photo / vidéo chantier','Vocal ou texte','Contenu préparé','Validation humaine','Publication ou programmation'].map((step: string, i: number) => <article><span>{String(i + 1).padStart(2, '0')}</span><strong>{step}</strong></article>)}</div>
+
+    <section class="section capability-section" aria-labelledby="coverage-title">
+      <div class="section-copy">
+        <p class="eyebrow">Couverture PubliTools</p>
+        <h2 id="coverage-title">Une page plus informative : création, diffusion, avis et preuves.</h2>
+        <p>Les pages gardent les informations importantes sans expliquer le produit avec des schémas lourds. Les icônes PubliTools rendent les fonctions lisibles rapidement.</p>
+      </div>
+      <div class="capability-grid">
+        {coreCapabilities.map(([title, body, src]) => (
+          <article class="capability-card">
+            <img src={src} alt="" loading="lazy" width="48" height="48" />
+            <h3>{title}</h3>
+            <p>{body}</p>
+          </article>
+        ))}
+      </div>
     </section>
+
     {d.sections.map((section: any, index: number) => (
-      <section class:list={["section", index % 2 && "section--alt"]}>
+      <section class:list={["section", "feature-section", index % 2 && "section--alt"]}>
         <div class="section-copy"><p class="eyebrow">{section.eyebrow}</p><h2>{section.title}</h2><p>{section.body}</p><ul class="check-list">{section.bullets.map((b: string) => <li>{b}</li>)}</ul></div>
         <VisualPanel kind={section.visual} />
       </section>
     ))}
+
+    <section class="section network-section" aria-labelledby="network-title">
+      <div class="section-copy">
+        <p class="eyebrow">Destinations connectées</p>
+        <h2 id="network-title">Une validation, plusieurs présences en ligne.</h2>
+        <p>PubliTools prépare les contenus et permet de publier ou programmer sur les destinations utiles aux entreprises du bâtiment.</p>
+      </div>
+      <div class="network-large-grid">
+        {networkIcons.map(([name, src]) => <article><img src={src} alt="" loading="lazy" width="48" height="48" /><strong>{name}</strong></article>)}
+      </div>
+    </section>
+
     <section class="section proof" id="pricing"><div><p class="eyebrow">Preuves et offres</p><h2>{d.proofIntro}</h2><p>{d.proofNote}</p></div><div class="proof-grid">{d.proofs.map((proof: string) => <article>{proof}</article>)}</div><div class="pricing"><article><span>Starter</span><strong>19,90 €/mois</strong><p>10 publications/mois.</p></article><article class="featured"><span>Régulier</span><strong>39,90 €/mois</strong><p>Publications illimitées, programmation, mise en avant des avis.</p></article></div></section>
     <section class="section faq"><div><p class="eyebrow">FAQ</p><h2>Questions fréquentes</h2></div><div class="faq-list">{d.faq.map(([q, a]: [string, string]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div></section>
     <section class="final-cta"><p>{d.finalLine}</p><a class="btn btn-primary" href="#pricing">{d.primaryCta}</a></section>
@@ -47,8 +100,8 @@ const d = variant.data;
     import { gsap } from 'gsap';
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!reduce) {
-      gsap.from('[data-motion] .hero-card', { y: 18, opacity: 0, stagger: 0.18, duration: 0.65, ease: 'power2.out' });
-      gsap.from('[data-motion] .hero-destinations span', { scale: 0.92, opacity: 0, stagger: 0.08, delay: 0.45, duration: 0.45, ease: 'power2.out' });
+      gsap.from('[data-motion] .hero-media-card, [data-motion] .hero-ui-card', { y: 18, opacity: 0, stagger: 0.16, duration: 0.65, ease: 'power2.out' });
+      gsap.from('[data-motion] .hero-icon-strip article', { y: 10, opacity: 0, stagger: 0.07, delay: 0.35, duration: 0.4, ease: 'power2.out' });
     }
   </script>
 </BaseLayout>

@@ -37,5 +37,7 @@ export const assets = {
     resultatsMesures: iconBase + '18-resultats-mesures.svg',
     artisanEntrepriseBtp: iconBase + '19-artisan-entreprise-btp.svg',
     reseauxConnectes: iconBase + '20-reseaux-connectes.svg',
+    generationLogoIa: iconBase + '21-generation-logo-ia.svg',
+    charteAppliquee: iconBase + '22-charte-appliquee.svg',
   },
 } as const;

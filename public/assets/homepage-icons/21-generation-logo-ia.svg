@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Badge carré avec toit (évoque logo simple entreprise BTP) -->
+  <rect x="10" y="16" width="20" height="20" rx="2" fill="#F4F6F8" stroke="#0B1F3A" stroke-width="2"/>
+  <!-- Toit orange simple -->
+  <path d="M10 20 L20 12 L30 20" fill="#FF7A1A" stroke="#101820" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Étincelles IA génération (3 petites étoiles oranges) -->
+  <path d="M34 14 L35 16 L37 17 L35 18 L34 20 L33 18 L31 17 L33 16 Z" fill="#FF7A1A"/>
+  <path d="M38 20 L39 22 L41 23 L39 24 L38 26 L37 24 L35 23 L37 22 Z" fill="#FF7A1A"/>
+  <path d="M36 28 L37 30 L39 31 L37 32 L36 34 L35 32 L33 31 L35 30 Z" fill="#FF7A1A"/>
+  <!-- Check subtil navy en bas à droite du badge -->
+  <path d="M26 30 L28 32 L32 28" stroke="#0B1F3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: OWNER/publitools-homepage-variants-fr
+  repo: publitech/publitools-homepage-variants-fr
   branch: main
 
 media_folder: public/uploads

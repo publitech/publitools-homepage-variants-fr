@@ -1,0 +1,33 @@
+---
+import { assets } from '../data/assets';
+const { kind = 'publish' } = Astro.props;
+const previewMap = [
+  ['Google Business', assets.google],
+  ['Facebook', assets.facebook],
+  ['Instagram', assets.instagram],
+  ['LinkedIn', assets.linkedin],
+];
+---
+<div class="visual-panel" data-visual={kind}>
+  {kind === 'beforeAfter' && (
+    <div class="before-after">
+      <figure><img src={assets.avant} alt="Cuisine avant rénovation." loading="lazy" /><figcaption>Avant</figcaption></figure>
+      <figure><img src={assets.apres} alt="Cuisine rénovée après travaux." loading="lazy" /><figcaption>Après</figcaption></figure>
+    </div>
+  )}
+  {kind === 'validation' && <img class="wide-mockup" src={assets.ui} alt="Écran PubliTools de validation avec texte, visuel, boutons Programmer et Publier, et 4 destinations cochées." loading="lazy" />}
+  {kind === 'sms' && <img class="phone-mockup" src={assets.sms} alt="Mockup SMS de demande d’avis Google envoyé à un client." loading="lazy" />}
+  {kind === 'reviewCard' && <img class="square-mockup" src={assets.avis} alt="Visuel d’avis Google anonymisé transformé en contenu brandé." loading="lazy" />}
+  {(kind === 'publish' || kind === 'output' || kind === 'reviews') && (
+    <div class="preview-grid">
+      {previewMap.map(([name, src]) => <figure><img src={src} alt={`Preview native ${name} générée depuis un chantier.`} loading="lazy" /><figcaption>{name}</figcaption></figure>)}
+    </div>
+  )}
+  {(kind === 'material' || kind === 'voice') && (
+    <div class="input-cards">
+      <img src={assets.app} alt="Mockup mobile PubliTools avec chantiers récents." loading="lazy" />
+      <div class="wave-card"><span>Vocal chantier</span><i></i><i></i><i></i><i></i><i></i></div>
+      <img src={assets.icons} alt="Icônes Google Business, Facebook, Instagram et LinkedIn." loading="lazy" />
+    </div>
+  )}
+</div>

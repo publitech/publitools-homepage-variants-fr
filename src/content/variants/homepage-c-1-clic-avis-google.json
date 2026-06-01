@@ -1,0 +1,29 @@
+{
+  "label": "Variante C",
+  "angle": "1 clic + avis Google",
+  "route": "/fr/homepage-c-1-clic-avis-google/",
+  "recommendedFor": "Conversion immédiate",
+  "risk": "Réduction à outil de diffusion",
+  "h1": "Publiez sur Google Business et vos réseaux en 1 clic. Demandez plus d’avis Google.",
+  "subheadline": "PubliTools transforme vos photos, vidéos, vocaux et avis en contenus prêts à valider, puis les publie ou programme sur Google Business, Facebook, Instagram et LinkedIn.",
+  "primaryCta": "Lancer mon essai gratuit",
+  "secondaryCta": "Voir le flow 1 clic",
+  "badges": ["1 validation", "4 destinations", "SMS avis", "Avis réutilisés"],
+  "reassurance": "14 jours d’essai · Sans engagement · Carte bancaire requise",
+  "heroCopy": ["Vous ajoutez une photo, une vidéo ou un vocal de chantier.", "PubliTools prépare le texte, le visuel et les formats.", "Vous validez.", "PubliTools publie ou programme.", "Google Business, Facebook, Instagram, LinkedIn."],
+  "heroMotion": "c-hero-one-click",
+  "heroImage": "https://pub-5e559559ce914c5990f858683a782702.r2.dev/assets/website/homepage/fr/2026-06-01/chantier-electricite.png",
+  "heroImageAlt": "Illustration chantier électricité utilisée comme matière de publication.",
+  "sections": [
+    {"eyebrow":"Validation","title":"Validez une fois","body":"PubliTools prépare. Vous gardez la main avant publication : texte, design, destinations et moment de publication.","bullets":["Relire le texte","Corriger si besoin","Choisir le design","Sélectionner les destinations","Publier ou programmer"],"visual":"validation"},
+    {"eyebrow":"4 destinations","title":"Publiez ou programmez sur 4 destinations","body":"Plus besoin de refaire réseau par réseau. Vous validez une fois. PubliTools adapte et publie sur les 4 destinations.","bullets":["Google Business","Facebook","Instagram","LinkedIn","Programmation possible"],"visual":"publish"},
+    {"eyebrow":"Timing avis","title":"Demandez l’avis au bon moment","body":"Après un chantier, le bon moment passe vite. PubliTools prépare une demande d’avis par SMS avec le lien Google.","bullets":["Numéro client","SMS préparé","Lien d’avis Google","Suivi de la demande"],"visual":"sms"},
+    {"eyebrow":"Preuve locale","title":"Transformez les avis en contenus visibles","body":"Un bon avis ne doit pas rester seul sur Google. Il peut devenir un visuel à vos couleurs et un post pour vos réseaux.","bullets":["Visuel à vos couleurs","Post Facebook","Post Instagram","Publication LinkedIn","Contenu Google Business"],"visual":"reviewCard"},
+    {"eyebrow":"Création","title":"Créez aussi vos visuels chantier","body":"PubliTools ne fait pas que publier. Il prépare aussi le contenu à partir d’une photo, vidéo ou vocal.","bullets":["Texte de publication","Photo retouchée","Carrousel","Avant/après","Logo et couleurs","Variantes adaptées"],"visual":"beforeAfter"}
+  ],
+  "proofIntro": "Quand vos chantiers et vos avis sortent plus souvent, votre entreprise devient plus visible.",
+  "proofs": ["+600% de vues sur les posts chantier", "+35% d’avis collectés", "+12 places gagnées en moyenne sur Google", "+40% de demandes de devis"],
+  "proofNote": "Résultats observés sur 50+ artisans après 3 mois. Ce ne sont pas des garanties individuelles.",
+  "faq": [["Je dois gérer 4 réseaux à la main ?", "Non. Vous validez dans PubliTools, puis vous publiez ou programmez sur vos destinations connectées."], ["Est-ce que je peux corriger avant publication ?", "Oui. Vous gardez la main avant chaque publication."], ["Comment PubliTools aide pour les avis Google ?", "Il prépare une demande d’avis par SMS, puis peut transformer l’avis reçu en contenu visible."], ["Est-ce que PubliTools gère tout Google Business ?", "Non. PubliTools publie sur Google Business et utilise les avis Google, mais ne promet pas une gestion complète de la fiche."]],
+  "finalLine": "Validez une fois. Publiez sur les 4 destinations. Demandez plus d’avis."
+}

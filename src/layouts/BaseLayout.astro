@@ -1,0 +1,17 @@
+---
+interface Props { title: string; description?: string; }
+const { title, description = 'Variantes homepage PubliTools France.' } = Astro.props;
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://pub-5e559559ce914c5990f858683a782702.r2.dev" crossorigin />
+    <link rel="stylesheet" href="/styles/global.css" />
+  </head>
+  <body><slot /></body>
+</html>

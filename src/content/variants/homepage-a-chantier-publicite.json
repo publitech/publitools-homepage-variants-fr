@@ -1,0 +1,29 @@
+{
+  "label": "Variante A",
+  "angle": "Chantier → publicité",
+  "route": "/fr/homepage-a-chantier-publicite/",
+  "recommendedFor": "Adhésion terrain France/BTP",
+  "risk": "Visuel chantier trop stock",
+  "h1": "Faites de vos chantiers votre meilleure publicité",
+  "subheadline": "1 photo + 1 vocal = 1 publication prête à valider, programmer ou publier en 1 clic sur Google Business, Facebook, Instagram et LinkedIn.",
+  "primaryCta": "Créer ma première publication",
+  "secondaryCta": "Voir un chantier transformé",
+  "badges": ["Google Business", "Facebook", "Instagram", "LinkedIn"],
+  "reassurance": "14 jours d’essai · Sans engagement · Carte bancaire requise",
+  "heroCopy": ["Vous prenez la photo.", "Vous expliquez en vocal.", "PubliTools prépare le texte, le visuel et les formats.", "Vous validez.", "Vous publiez partout en 1 clic."],
+  "heroMotion": "a-hero-flow",
+  "heroImage": "https://pub-5e559559ce914c5990f858683a782702.r2.dev/assets/website/homepage/fr/2026-06-01/chantier-salle-bain.png",
+  "heroImageAlt": "Illustration chantier salle de bain en cours utilisée comme matière de publication.",
+  "sections": [
+    {"eyebrow":"Matière terrain","title":"Vous avez déjà la matière","body":"Vos photos de chantier, vos explications et vos avis sont déjà là. PubliTools les met au propre pour votre fiche Google et vos réseaux.","bullets":["Photos ou vidéos de chantier","Vocal ou texte","Avis Google","Logo et couleurs","Réseaux connectés"],"visual":"material"},
+    {"eyebrow":"Création","title":"1 photo + 1 vocal, c’est suffisant","body":"Pas besoin d’écrire un texte parfait. PubliTools prépare un texte clair, des variantes par réseau et un visuel à vos couleurs.","bullets":["Texte clair","Variantes par réseau","Visuel à vos couleurs","Publication Google Business","Format réseaux sociaux"],"visual":"voice"},
+    {"eyebrow":"Image","title":"Des photos plus propres, à vos couleurs","body":"Une photo brute montre le travail. Une photo propre rassure plus vite. Votre entreprise reste reconnaissable.","bullets":["Retouche photo","Avant/après","Carrousel","Logo","Couleurs"],"visual":"beforeAfter"},
+    {"eyebrow":"Diffusion","title":"Publiez en 1 clic sur 4 destinations","body":"Le vrai gain n’est pas seulement de créer le contenu. C’est de ne pas tout refaire à la main.","bullets":["Vous validez","Vous choisissez les destinations","Vous publiez en 1 clic","Ou vous programmez pour plus tard"],"visual":"publish"},
+    {"eyebrow":"Avis Google","title":"Demandez plus d’avis Google par SMS","body":"Un client satisfait peut devenir une preuve visible. PubliTools prépare le SMS, puis l’avis peut devenir un visuel.","bullets":["Numéro client","SMS préparé","Lien d’avis Google","Avis reçu","Contenu visible"],"visual":"reviews"}
+  ],
+  "proofIntro": "Des chantiers et des avis visibles plus régulièrement.",
+  "proofs": ["+600% de vues sur les posts chantier", "+35% d’avis collectés", "+12 places gagnées en moyenne sur Google", "+40% de demandes de devis"],
+  "proofNote": "Résultats observés sur 50+ artisans après 3 mois. Ce ne sont pas des garanties individuelles.",
+  "faq": [["Est-ce que je garde le contrôle ?", "Oui. Vous relisez, modifiez et validez avant publication."], ["Où PubliTools publie ?", "Google Business, Facebook, Instagram et LinkedIn."], ["Est-ce que PubliTools récupère des avis ?", "PubliTools vous aide à demander des avis par SMS, puis à transformer les avis reçus en contenus visibles."], ["Est-ce que les résultats sont garantis ?", "Non. Les chiffres sont des résultats observés sur 50+ artisans après 3 mois."]],
+  "finalLine": "Votre prochain chantier peut déjà faire votre publicité."
+}

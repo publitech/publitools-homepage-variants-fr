@@ -1,0 +1,21 @@
+{
+  "name": "publitools-homepage-variants-fr",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/check": "latest",
+    "astro": "latest",
+    "gsap": "latest",
+    "typescript": "latest"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}

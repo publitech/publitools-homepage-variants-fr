@@ -1,0 +1,54 @@
+backend:
+  name: github
+  repo: OWNER/publitools-homepage-variants-fr
+  branch: main
+
+media_folder: public/uploads
+public_folder: /uploads
+site_url: https://publitools.ai
+display_url: https://publitools.ai
+locale: fr
+
+collections:
+  - name: variants
+    label: Variantes homepage
+    folder: src/content/variants
+    extension: json
+    format: json
+    create: false
+    slug: "{{slug}}"
+    fields:
+      - { name: label, label: Label, widget: string }
+      - { name: angle, label: Angle, widget: string }
+      - { name: route, label: Route, widget: string }
+      - { name: recommendedFor, label: Usage recommandé, widget: string }
+      - { name: risk, label: Risque, widget: string }
+      - { name: h1, label: H1, widget: string }
+      - { name: subheadline, label: Subheadline, widget: text }
+      - { name: primaryCta, label: CTA principal, widget: string }
+      - { name: secondaryCta, label: CTA secondaire, widget: string }
+      - { name: reassurance, label: Micro-réassurance, widget: string }
+      - { name: badges, label: Badges, widget: list, field: { name: badge, label: Badge, widget: string } }
+      - { name: heroCopy, label: Copy hero, widget: list, field: { name: line, label: Ligne, widget: string } }
+      - { name: heroMotion, label: Motion key, widget: string }
+      - { name: heroImage, label: Image hero R2, widget: string }
+      - { name: heroImageAlt, label: Alt image hero, widget: string }
+      - label: Sections
+        name: sections
+        widget: list
+        fields:
+          - { name: eyebrow, label: Eyebrow, widget: string }
+          - { name: title, label: Titre, widget: string }
+          - { name: body, label: Texte, widget: text }
+          - { name: visual, label: Type visuel, widget: select, options: [material, voice, beforeAfter, publish, reviews, output, validation, sms, reviewCard] }
+          - { name: bullets, label: Puces, widget: list, field: { name: bullet, label: Puce, widget: string } }
+      - { name: proofIntro, label: Intro preuves, widget: string }
+      - { name: proofs, label: Preuves, widget: list, field: { name: proof, label: Preuve, widget: string } }
+      - { name: proofNote, label: Note preuves, widget: text }
+      - label: FAQ
+        name: faq
+        widget: list
+        fields:
+          - { name: question, label: Question, widget: string }
+          - { name: answer, label: Réponse, widget: text }
+      - { name: finalLine, label: Ligne CTA final, widget: string }

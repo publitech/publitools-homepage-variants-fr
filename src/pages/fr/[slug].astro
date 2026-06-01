@@ -1,0 +1,10 @@
+---
+import { getCollection } from 'astro:content';
+import VariantPage from '../../components/VariantPage.astro';
+export async function getStaticPaths() {
+  const variants = await getCollection('variants');
+  return variants.map((variant) => ({ params: { slug: variant.id }, props: { variant } }));
+}
+const { variant } = Astro.props;
+---
+<VariantPage variant={variant} />

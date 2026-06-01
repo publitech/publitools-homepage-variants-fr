@@ -1,0 +1,29 @@
+{
+  "label": "Variante B",
+  "angle": "IA marketing bâtiment",
+  "route": "/fr/homepage-b-ia-marketing-batiment/",
+  "recommendedFor": "Positionnement catégorie",
+  "risk": "SaaS abstrait / IA marketing froid",
+  "h1": "L’IA qui aide les entreprises du bâtiment à faire leur publicité sur Internet",
+  "subheadline": "Photos, vidéos, vocaux, avis Google, logo, couleurs : PubliTools prépare vos textes, visuels et publications. Vous validez, puis vous publiez ou programmez en 1 clic.",
+  "primaryCta": "Lancer mon essai gratuit",
+  "secondaryCta": "Voir ce que PubliTools prépare",
+  "badges": ["Google Business", "Facebook", "Instagram", "LinkedIn"],
+  "reassurance": "14 jours d’essai · Sans engagement · Carte bancaire requise",
+  "heroCopy": ["Vous partez d’un chantier, d’un vocal ou d’un avis.", "PubliTools prépare les contenus.", "Vous validez.", "Vous publiez sur 4 destinations.", "Vous demandez plus d’avis Google."],
+  "heroMotion": "b-system",
+  "heroImage": "https://pub-5e559559ce914c5990f858683a782702.r2.dev/assets/website/homepage/fr/2026-06-01/chantier-facade-ravalement.png",
+  "heroImageAlt": "Illustration ravalement de façade utilisée comme exemple de chantier réel.",
+  "sections": [
+    {"eyebrow":"Entrées simples","title":"Ce que vous donnez à PubliTools","body":"Pas besoin d’un service marketing. Vous partez de ce que vous avez déjà.","bullets":["Photo ou vidéo chantier","Vocal ou texte","Avis Google","Logo","Couleurs","Réseaux connectés"],"visual":"material"},
+    {"eyebrow":"Préparation","title":"PubliTools ne prépare pas seulement un texte","body":"Il peut générer des captions, des variantes par réseau, des photos retouchées, des carrousels et des visuels d’avis client.","bullets":["Captions","Variantes réseau","Retouche photo","Carrousel","Publication Google Business","Visuel avis"],"visual":"output"},
+    {"eyebrow":"Contrôle","title":"L’IA prépare. Vous décidez.","body":"Avant publication, vous pouvez relire, modifier, choisir le design, sélectionner les réseaux, publier maintenant ou programmer.","bullets":["Relire","Modifier","Choisir le design","Sélectionner les réseaux","Publier","Programmer"],"visual":"validation"},
+    {"eyebrow":"Identité","title":"À vos couleurs, pas générique","body":"Vos chantiers restent les vôtres. PubliTools reprend votre logo, vos couleurs, vos infos entreprise, votre chantier et votre avis client.","bullets":["Logo","Couleurs","Infos entreprise","Chantier","Avis client"],"visual":"beforeAfter"},
+    {"eyebrow":"Sortie","title":"Publiez, programmez, demandez des avis","body":"Une fois validé, le contenu peut sortir sur Google Business, Facebook, Instagram et LinkedIn. En 1 clic, ou programmé pour plus tard.","bullets":["Google Business","Facebook","Instagram","LinkedIn","SMS avis","Avis transformé"],"visual":"reviews"}
+  ],
+  "proofIntro": "Des résultats mesurés, pas des promesses magiques.",
+  "proofs": ["+600% de vues sur les posts chantier", "+12 places gagnées en moyenne sur Google", "+40% de demandes de devis", "+35% d’avis collectés"],
+  "proofNote": "Sur 50+ artisans après 3 mois. Ce ne sont pas des garanties individuelles.",
+  "faq": [["Est-ce que PubliTools fait tout à ma place ?", "Non. PubliTools prépare, vous validez avant publication."], ["Quelles matières puis-je utiliser ?", "Photos, vidéos, vocaux, avis Google, logo, couleurs et réseaux connectés."], ["Où les publications sortent-elles ?", "Sur Google Business, Facebook, Instagram et LinkedIn, selon vos destinations connectées."], ["Les chiffres sont-ils garantis ?", "Non. Ce sont des résultats observés sur 50+ artisans après 3 mois."]],
+  "finalLine": "Essayez avec un vrai chantier."
+}

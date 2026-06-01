@@ -1,0 +1,6 @@
+---
+const { badges = [] } = Astro.props;
+---
+<ul class="network-badges" aria-label="Destinations et capacités">
+  {badges.map((badge: string) => <li>{badge}</li>)}
+</ul>

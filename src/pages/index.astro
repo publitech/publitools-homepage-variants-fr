@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+const variants = await getCollection('variants');
+const rows = variants.sort((a, b) => a.data.label.localeCompare(b.data.label));
+---
+<BaseLayout title="Comparatif — 3 variantes homepage PubliTools France" description="Index comparatif des trois variantes homepage PubliTools France.">
+  <main class="index-page">
+    <section class="index-hero">
+      <p class="eyebrow">PubliTools France</p>
+      <h1>3 variantes homepage à comparer</h1>
+      <p>Trois angles distincts, mêmes garde-fous : chantier réel, validation humaine, publication ou programmation en 1 clic, 4 destinations et avis Google par SMS.</p>
+    </section>
+    <section class="compare-grid" aria-label="Comparatif variantes">
+      {rows.map((variant) => (
+        <article class="compare-card">
+          <span>{variant.data.label}</span><h2>{variant.data.angle}</h2><p>{variant.data.h1}</p>
+          <dl><div><dt>Usage</dt><dd>{variant.data.recommendedFor}</dd></div><div><dt>Risque</dt><dd>{variant.data.risk}</dd></div></dl>
+          <a class="btn btn-primary" href={variant.data.route}>Voir la variante</a>
+        </article>
+      ))}
+    </section>
+    <section class="matrix"><h2>Matrice courte</h2><div class="table-wrap"><table><thead><tr><th>Critère</th>{rows.map(v => <th>{v.data.label}</th>)}</tr></thead><tbody><tr><td>Force</td><td>Adhésion terrain</td><td>Catégorie IA bâtiment</td><td>Conversion immédiate</td></tr><tr><td>Compréhension &lt;5 s</td><td>Forte</td><td>Moyenne à forte si visuel concret</td><td>Très forte</td></tr><tr><td>Point clé</td><td>Le chantier devient publicité</td><td>PubliTools prépare tout avant validation</td><td>1 validation, 4 destinations, SMS avis</td></tr></tbody></table></div></section>
+  </main>
+</BaseLayout>

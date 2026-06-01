@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NetworkBadges from './NetworkBadges.astro';
+import CtaGroup from './CtaGroup.astro';
+import VisualPanel from './VisualPanel.astro';
+import { assets } from '../data/assets';
+const { variant } = Astro.props;
+const d = variant.data;
+---
+<BaseLayout title={`${d.label} — ${d.angle} — PubliTools`} description={d.subheadline}>
+  <header class="site-header">
+    <a href="/" class="brand" aria-label="Retour index variantes"><span>Publi</span>Tools</a>
+    <nav aria-label="Variantes"><a href="/fr/homepage-a-chantier-publicite/">A</a><a href="/fr/homepage-b-ia-marketing-batiment/">B</a><a href="/fr/homepage-c-1-clic-avis-google/">C</a></nav>
+  </header>
+  <main>
+    <section class="hero" data-motion={d.heroMotion}>
+      <div class="hero-copy">
+        <p class="eyebrow">{d.label} · {d.angle}</p>
+        <h1>{d.h1}</h1>
+        <p class="lead">{d.subheadline}</p>
+        <CtaGroup primary={d.primaryCta} secondary={d.secondaryCta} />
+        <NetworkBadges badges={d.badges} />
+        <p class="reassurance">{d.reassurance}</p>
+      </div>
+      <div class="hero-stage" id="demo">
+        <div class="hero-card hero-card--photo"><img src={d.heroImage} alt={d.heroImageAlt} loading="eager" /></div>
+        <div class="hero-card hero-card--ui"><img src={assets.ui} alt="Interface de validation PubliTools avec 4 destinations activées." loading="eager" /></div>
+        <div class="hero-destinations" aria-label="Publication 4 destinations"><span>Google Business</span><span>Facebook</span><span>Instagram</span><span>LinkedIn</span></div>
+        <div class="hero-flow-copy">{d.heroCopy.map((item: string) => <p>{item}</p>)}</div>
+      </div>
+    </section>
+    <section class="section section--tight" aria-labelledby="how-title">
+      <p class="eyebrow">Mécanisme</p><h2 id="how-title">Photo, vocal, validation, publication.</h2>
+      <div class="process">{['Photo / vidéo chantier','Vocal ou texte','Contenu préparé','Validation humaine','Publication ou programmation'].map((step: string, i: number) => <article><span>{String(i + 1).padStart(2, '0')}</span><strong>{step}</strong></article>)}</div>
+    </section>
+    {d.sections.map((section: any, index: number) => (
+      <section class:list={["section", index % 2 && "section--alt"]}>
+        <div class="section-copy"><p class="eyebrow">{section.eyebrow}</p><h2>{section.title}</h2><p>{section.body}</p><ul class="check-list">{section.bullets.map((b: string) => <li>{b}</li>)}</ul></div>
+        <VisualPanel kind={section.visual} />
+      </section>
+    ))}
+    <section class="section proof" id="pricing"><div><p class="eyebrow">Preuves et offres</p><h2>{d.proofIntro}</h2><p>{d.proofNote}</p></div><div class="proof-grid">{d.proofs.map((proof: string) => <article>{proof}</article>)}</div><div class="pricing"><article><span>Starter</span><strong>19,90 €/mois</strong><p>10 publications/mois.</p></article><article class="featured"><span>Régulier</span><strong>39,90 €/mois</strong><p>Publications illimitées, programmation, mise en avant des avis.</p></article></div></section>
+    <section class="section faq"><div><p class="eyebrow">FAQ</p><h2>Questions fréquentes</h2></div><div class="faq-list">{d.faq.map(([q, a]: [string, string]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div></section>
+    <section class="final-cta"><p>{d.finalLine}</p><a class="btn btn-primary" href="#pricing">{d.primaryCta}</a></section>
+  </main>
+  <script>
+    import { gsap } from 'gsap';
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce) {
+      gsap.from('[data-motion] .hero-card', { y: 18, opacity: 0, stagger: 0.18, duration: 0.65, ease: 'power2.out' });
+      gsap.from('[data-motion] .hero-destinations span', { scale: 0.92, opacity: 0, stagger: 0.08, delay: 0.45, duration: 0.45, ease: 'power2.out' });
+    }
+  </script>
+</BaseLayout>
